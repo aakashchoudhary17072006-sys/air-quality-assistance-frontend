@@ -1,0 +1,59 @@
+# ==============================================================================
+# Urban Air Quality Assistance - Root .gitignore
+# ==============================================================================
+
+# Environment Variables & API Keys (Strictly keep secrets local)
+.env
+backend/.env
+*.env
+*.env.local
+*.env.*.local
+
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Python Bytecode & Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite Database Files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Backup & Temporary Files
+*.bak
+*.backup
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing & Scratch Files
+scratch/
