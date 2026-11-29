@@ -70,3 +70,12 @@ scratch/
 # Environment secrets
 **/.env
 */.env.
+# Environment Secrets
+.env
+**/.env
+backend/.env
+
+# Python Virtual Environments
+.venv/
+venv/
+backend/.venv/
